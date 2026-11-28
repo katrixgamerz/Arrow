@@ -2,7 +2,7 @@
 A simple discord bot code , easy to use.
 
 
-#  My Discord Bot – Your Simple Server Assistant
+#  Arrow – Your Simple Server Assistant
 
 Meet **Arrow**, a custom-built Discord bot designed to make server management easier and provide useful commands for everyday server activities.
 
