@@ -57,7 +57,7 @@ The bot displays an organized help embed containing its available commands and d
 
 ## 🔐 Permissions and Safety
 
-My Discord Bot uses permission checks to ensure that moderation commands are available only to authorized users. It also checks the bot's permissions before performing moderation actions.
+Arrow uses permission checks to ensure that moderation commands are available only to authorized users. It also checks the bot's permissions before performing moderation actions.
 
 The bot is designed to provide useful server-management functionality without unnecessary destructive features.
 
@@ -65,8 +65,8 @@ The bot is designed to provide useful server-management functionality without un
 
 Invite the bot to your Discord server, grant the required permissions, and start using its commands.
 
-Whether you need a simple announcement tool, member warnings, timeouts, or a quick command guide, My Discord Bot brings these useful features together in one place.
+Whether you need a simple announcement tool, member warnings, timeouts, or a quick command guide, Arrow brings these useful features together in one place.
 
-**Thank you for checking out My Discord Bot! ❤️**
+**Thank you for checking out Arrow! **
 
 More features and improvements may be added in future updates.
